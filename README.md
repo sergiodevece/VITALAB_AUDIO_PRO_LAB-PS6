@@ -17,3 +17,7 @@ En un sintetizador, esto significa poder explicar de antemano qué debe ocurrir 
 ## Estado del proyecto
 
 El proyecto se encuentra en fase de diseño. Todavía no hay una versión del instrumento disponible para descarga ni resultados de validación de audio.
+
+## Hitos de diseño
+
+- [Cierre visual R03 C01 (31 de diciembre de 2026)](docs/2026-12-31-cierre-diseno-boreal.md): 8 bloques de diseño aprobados; evidencias visuales y controles reportados. Arquitectura técnica y validación del instrumento pendientes.
